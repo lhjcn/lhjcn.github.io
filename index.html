@@ -114,7 +114,7 @@
       <footer id="footer">
   <div class="outer">
     <div id="footer-info" class="inner">
-      &copy; 2026 John Doe<br>
+      &copy; <span id="year"></span> John Doe<br>
       Powered by <a href="https://liuhongji.cn/" target="_blank">个人成长记录</a>
       <a href="http://beian.miit.gov.cn/" target="_blank">鲁ICP备16035700号-1
 </a>
@@ -129,6 +129,9 @@
     <a href="/archives" class="mobile-nav-link">Archives</a>
 </nav>
 <script src="/js/jquery-3.6.4.min.js"></script>
+<script>
+new Date().toLocaleString('zh-CN', { timeZone: 'Asia/Shanghai', year: 'numeric' });
+</script>
 <script src="/fancybox/jquery.fancybox.min.js"></script>
 <script src="/js/script.js"></script>
   </div>
