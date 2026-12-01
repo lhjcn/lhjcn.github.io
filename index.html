@@ -130,7 +130,7 @@
 </nav>
 <script src="/js/jquery-3.6.4.min.js"></script>
 <script>
-new Date().toLocaleString('zh-CN', { timeZone: 'Asia/Shanghai', year: 'numeric' });
+document.getElementById('year').textContent = new Date().toLocaleString('zh-CN', { timeZone: 'Asia/Shanghai', year: 'numeric' });
 </script>
 <script src="/fancybox/jquery.fancybox.min.js"></script>
 <script src="/js/script.js"></script>
